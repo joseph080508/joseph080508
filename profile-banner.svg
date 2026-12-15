@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+<title id="title">Joseph Herreño · Frontend Developer</title><desc id="desc">A midnight-blue technical grid with softly moving cyan waves.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#081525"/><stop offset="1" stop-color="#122f54"/></linearGradient>
+  <linearGradient id="line"><stop stop-color="#34d8ff" stop-opacity=".08"/><stop offset=".58" stop-color="#45bfff"/><stop offset="1" stop-color="#6e7aff" stop-opacity=".25"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#2eaaff" stop-opacity=".42"/><stop offset="1" stop-color="#2eaaff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7abfff" stroke-opacity=".14"/></pattern>
+  <clipPath id="frame"><rect width="920" height="220" rx="21"/></clipPath>
+</defs>
+<style>
+  .wave{animation:drift 8s ease-in-out infinite alternate}.wave.back{animation-duration:11s;animation-direction:alternate-reverse}.halo{animation:breathe 6s ease-in-out infinite alternate}.spark{animation:pulse 4s ease-in-out infinite alternate}.spark.late{animation-delay:-2s}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(24px,-12px)}}
+  @keyframes breathe{from{opacity:.55}to{opacity:1}}
+  @keyframes pulse{from{opacity:.3}to{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.wave,.halo,.spark{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="920" height="220" fill="url(#bg)"/>
+  <ellipse class="halo" cx="748" cy="77" rx="315" ry="177" fill="url(#halo)"/>
+  <rect width="920" height="220" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#line)">
+    <g class="wave back" opacity=".55" stroke-width="1.4"><path d="M468 198 C566 198 560 131 641 126 S735 165 804 96 S875 43 951 49"/><path d="M460 215 C574 215 575 146 651 145 S740 181 815 112 S891 62 961 64"/></g>
+    <g class="wave" stroke-width="2"><path d="M482 182 C558 180 553 109 636 105 S721 147 793 78 S870 26 946 30"/><path d="M482 197 C562 197 560 123 645 119 S729 161 804 90 S880 40 956 43" opacity=".36"/><circle cx="636" cy="105" r="4" fill="#b2eeff" stroke="#63dcff" class="spark"/><circle cx="793" cy="78" r="3" fill="#b2eeff" class="spark late"/></g>
+  </g>
+  <text x="44" y="53" fill="#69d8ff" font-family="monospace" font-size="15" letter-spacing="3">FRONTEND DEVELOPER</text>
+  <text x="41" y="126" fill="#f5fbff" font-family="system-ui,sans-serif" font-size="59" font-weight="740" letter-spacing="-2">Joseph Herreño</text>
+  <text x="45" y="169" fill="#bbd6ee" font-family="system-ui,sans-serif" font-size="19">React / TypeScript / Next.js</text>
+</g>
+<rect x=".5" y=".5" width="919" height="219" rx="21" fill="none" stroke="#6ab8e4" stroke-opacity=".35"/>
+</svg>
